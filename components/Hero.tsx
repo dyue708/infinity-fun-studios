@@ -29,14 +29,17 @@ export const Hero: React.FC = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button 
+          <a 
+            href="https://apps.apple.com/ca/app/yatzy-choochoo/id6757427861"
+            target="_blank"
+            rel="noopener noreferrer"
             className="group relative inline-flex items-center justify-center px-8 py-3 text-base font-medium text-white bg-brand-purple rounded-full hover:bg-brand-purple/90 transition-all shadow-lg shadow-brand-purple/25 w-full sm:w-auto overflow-hidden"
           >
             <span className="relative z-10 flex items-center gap-2">
               Play Our Games <Gamepad2 size={20} />
             </span>
             <div className="absolute inset-0 bg-gradient-to-r from-brand-pink to-brand-purple opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-          </button>
+          </a>
         </div>
       </div>
     </div>

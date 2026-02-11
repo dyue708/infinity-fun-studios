@@ -1,5 +1,5 @@
 import React from 'react';
-import { Twitter, Instagram, Linkedin, Github, Rocket } from 'lucide-react';
+import { Twitter, Instagram, Linkedin, Github, Rocket, Gamepad2 } from 'lucide-react';
 import { NavProps } from '../types';
 
 export const Footer: React.FC<NavProps> = ({ onNavigate }) => {
@@ -18,6 +18,16 @@ export const Footer: React.FC<NavProps> = ({ onNavigate }) => {
             <p className="text-gray-400 max-w-sm mb-6">
               Creating joy through digital experiences. Based in Shanghai & San Francisco.
             </p>
+            <a 
+              href="https://apps.apple.com/ca/app/yatzy-choochoo/id6757427861"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex items-center justify-center px-6 py-2.5 text-sm font-medium text-white bg-brand-purple rounded-full hover:bg-brand-purple/90 transition-all shadow-lg shadow-brand-purple/25 mb-6"
+            >
+              <span className="flex items-center gap-2">
+                Play Our Games <Gamepad2 size={18} />
+              </span>
+            </a>
             <div className="flex space-x-4">
               <a href="#" className="text-gray-400 hover:text-white transition-colors"><Twitter size={20} /></a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors"><Instagram size={20} /></a>
